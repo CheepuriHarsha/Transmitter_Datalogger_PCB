@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SX1272LoRa_SMD") (type "KiCad") (uri "${KIPRJMOD}/Sx1262_module/SX1272LoRa_SMD.pretty") (options "") (descr ""))
+	(lib (name "SDcard") (type "KiCad") (uri "${KIPRJMOD}/SDcard.pretty") (options "") (descr ""))
+)
