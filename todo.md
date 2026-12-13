@@ -7,4 +7,3 @@
 - [ ] Write firmware to read sensors and save timestamped data.
 - [ ] Test transmitter readings and logged data.
 - [ ] Check power, connections, and operation in expected conditions.
-- [ ] Document setup and how to retrieve the data.
